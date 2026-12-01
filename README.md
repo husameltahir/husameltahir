@@ -18,7 +18,7 @@ A live site for households deciding whether a move to the UAE pays. Built solo, 
 - 20+ tools and 32 guides. Every figure shows its source and the date it was checked
 - 564 merged pull requests and 288 test files on 1 December 2026
 
-**[Visit landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=visit)** · [Case study](https://github.com/husameltahir/landed-case-study)
+**[Visit landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=visit)** · [Case study](https://github.com/husameltahir/relocation-platform-case-study)
 
 ## Bilingual voice agent · English and Arabic
 
