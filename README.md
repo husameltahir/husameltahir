@@ -1,51 +1,45 @@
-Strategic programs and partnerships lead in the UAE, with a background in chemical engineering. I've worked across big tech, FMCG multinationals and oil & gas.
+Program and partnerships lead in the UAE, with 13+ years in program roles. Chemical engineer by training. English and Arabic.
 
-Outside work I build AI products, several of them for bilingual use cases in English and Arabic.
+Before my current role I led the program that readied new Google Cloud data centre regions for launch (7+ sites across EMEA, APAC and the Americas), the logistics workstream of Reckitt's SAP rollouts in the Nordics and Turkey, and Lean and sourcing programs at GE.
 
-## What I've built
+Outside work I build AI products with AI coding tools (Claude Code and Lovable) and no engineering team. My part is the scope, the rules each product has to follow and the tests that check them.
 
-### Landed · [landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=heading)
+## Landed · [landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=heading)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/landed-dark.png">
-  <img src="assets/landed-light.png" width="100%" alt="Landed: the home page asking whether a UAE move is worth it for your household, a salary comparison result, and a sample decision report.">
+  <img src="assets/landed-light.png" width="100%" alt="Landed's home page, showing what a UAE offer leaves a household each month after rent, the housing fee and school fees.">
 </picture>
 
-A live platform for UK professionals deciding whether a move to the UAE is worth it for their household.
+A live site for households deciding whether a move to the UAE pays. Built solo, in open beta.
 
-- Compares UK take-home pay with a UAE package after rent, school fees and moving costs
-- Scored decision report and a step-by-step move plan
-- 20+ tools and 31 guides, with a dated source for every figure
-- Voice assistant in testing: answers in English and Arabic, including Gulf dialect, using only the site's guides ([code and test results](https://github.com/husameltahir/bilingual-voice-agent))
+- Compares take-home pay in the UK or the US with a UAE package after rent, school fees and the cost of the move
+- Gives a report with a verdict and a step-by-step move plan. Code sets the verdict from the money figures, and a check removes any sentence that quotes a figure the code did not calculate
+- 20+ tools and 32 guides. Every figure shows its source and the date it was checked
+- 564 merged pull requests and 288 test files on 1 December 2026
 
-**[Visit landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=visit)** · [Case study](https://github.com/husameltahir/relocation-platform-case-study)
+**[Visit landed.guide](https://www.landed.guide/?utm_source=github&utm_medium=profile&utm_content=visit)** · [Case study](https://github.com/husameltahir/landed-case-study)
 
-### Mudeef · guest concierge for holiday homes
+## Bilingual voice agent · English and Arabic
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mudeef-dark.png">
-  <img src="assets/mudeef-light.png" width="100%" alt="Two phone screens of the Mudeef demo in Arabic. Left: a question about parking costs is passed to the host. Right: the check-out time is answered from the house manual.">
-</picture>
+- An ElevenLabs voice agent that answers from Landed's guides and runs its salary comparison during the call
+- The whole agent is kept as code, with 28 tests in English and Arabic (Modern Standard and Gulf phrasing)
+- The first live run passed 5 of 28 tests. The fourth passed 25. The README explains each fix and the three tests that still fail
 
-- Turns a host's house manual into a chat assistant for guests, in English, Arabic, Russian and Hindi
-- Answers only from the manual; anything else, and anything involving money, goes to the host
-- Emergencies are caught before the AI sees them and get a fixed reply with the UAE emergency numbers
+**[Code and test results](https://github.com/husameltahir/bilingual-voice-agent)**
 
-**[Try the demo](https://mudeef-concierge-uae.lovable.app/demo?utm_source=github&utm_medium=profile)**
+## Program tools
 
-### Smaller builds
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/small-dark.png">
-  <img src="assets/small-light.png" width="100%" alt="Three smaller projects: Ahlan Score, Deck Forensics and Risk Radar.">
-</picture>
-
-- **Ahlan Score:** scores how quickly and how well a business answers new enquiries on WhatsApp, Instagram, web, phone and email, in English and Arabic. [Sample report](https://ahlan-score.lovable.app/sample?utm_source=github&utm_medium=profile)
+- **Risk Radar:** turns raw program updates into a risk register with an owner, a severity and a source for every item. [Live demo](https://husameltahir.github.io/risk-radar/?utm_source=github&utm_medium=profile) · [Code](https://github.com/husameltahir/risk-radar)
 - **Deck Forensics:** lists every font, colour and figure in a PowerPoint deck, inside the browser, without uploading the file. [Try it](https://deck-forensics.lovable.app/?utm_source=github&utm_medium=profile)
-- **Risk Radar:** turns raw program updates into a risk register with owners and sources. [Live demo](https://husameltahir.github.io/risk-radar/?utm_source=github&utm_medium=profile) · [Code](https://github.com/husameltahir/risk-radar)
+
+## Experiments
+
+- **Mudeef:** turns a holiday-home host's house manual into a guest chat assistant in English, Arabic, Russian and Hindi. Questions about money go to the host. [Try the demo](https://mudeef-concierge-uae.lovable.app/demo?utm_source=github&utm_medium=profile)
+- **Ahlan Score:** scores how quickly and how well a business answers new enquiries, in English and Arabic. [Sample report](https://ahlan-score.lovable.app/sample?utm_source=github&utm_medium=profile)
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/husam-eltahir/). Always happy to compare notes on putting AI in front of customers, especially bilingual use cases in both English and Arabic.
+[LinkedIn](https://www.linkedin.com/in/husam-eltahir/). I'm glad to compare notes on putting AI in front of customers in English and Arabic.
 
 <sub>Demo screens use sample data.</sub>
